@@ -16,7 +16,7 @@ Dados que podem ser redistribuídos legalmente e não apresentam risco relevante
 - documentação;
 - resultados publicados.
 
-## Dados de saúde
+### Dados de saúde
 
 Dados epidemiológicos individuais devem ser tratados como dados sensíveis. O compartilhamento deve priorizar:
 
@@ -27,7 +27,7 @@ Dados epidemiológicos individuais devem ser tratados como dados sensíveis. O c
 - agregações seguras;
 - procedimentos de acesso.
 
-## Dados territoriais sensíveis
+### Dados territoriais sensíveis
 
 A produção e o uso de informações provenientes de comunidades devem respeitar:
 
