@@ -37,10 +37,8 @@ A base de dados SESAM contempla:
 | [[01 — Visão Geral]] | Perguntas, objetivos, hipóteses e escopo |
 | [[02 — Gestão dos Dados]] | Como as bases são organizadas e integradas |
 | [[03 — Construção de metadados]] | Construção dos metadados |
-| [[04 — Métodos e Análises]] | Modelagem, redes e análises espaciais |
-| [[05 — Governança e Acesso]] | Níveis de acesso, ética e dados sensíveis |
-| [[06 — Reprodutibilidade]] | Estrutura de código, versões e ambientes |
-| [[07 — Produtos]] | Resultados, indicadores, mapas e publicações |
+| [[04 — Governança e Acesso]] | Níveis de acesso, ética e dados sensíveis |
+| [[05 — Produtos]] | Resultados, indicadores, mapas e publicações |
 
 ## Instituições e parceiros
 
