@@ -1,38 +1,25 @@
-## Arquitetura geral
-
-A arquitetura do SESAM deve separar **dados brutos**, **dados harmonizados**, **dados analíticos** e **produtos finais**.
+## Estrutura recomendada do repositório
 
 ```text
-FONTES ORIGINAIS
-      |
-      v
-01_raw
-      |
-      |-- documentação da fonte
-      |-- controle de versão
-      v
-02_harmonized
-      |
-      |-- nomes padronizados
-      |-- códigos territoriais
-      |-- datas
-      |-- taxonomia
-      |-- unidades
-      |-- metadados
-      v
-03_outputs
-      |
-      |-- mapas
-      |-- figuras
-      |-- tabelas
-      |-- relatórios
-      |-- documentação
-04_code
-      |
-      |-- scripts_harmonização
-      |-- scripts_indicadores
-      |-- scripts_outputs
-
+SESAM/
+├── README.md
+├── data/
+│   ├── raw/
+│      └── documentação da fonte
+│   ├── harmonized/
+│   ├── derived/
+│   └── README.md
+├── metadata/
+│   ├── datasets/
+│   └── variables/
+├── R/scripts
+├── python/scripts
+├── outputs/
+│   ├── figures/
+│   ├── tables/
+│   └── maps/
+├── docs/
+└── .github/
 ```
 
 ## Dimensão dos dados
@@ -83,8 +70,59 @@ Utilizar identificadores estáveis para:
 - variáveis;
 - versões de datasets.
 
-## Regra de ouro
+## Código
 
-**Nunca sobrescrever o dado original.**
+Todo script deve:
+
+- ter nome descritivo;
+- possuir cabeçalho com objetivo;
+- informar dependências;
+- evitar caminhos absolutos;
+- registrar parâmetros;
+- gerar logs quando necessário;
+- ser versionado no Git.
+
+## Ambientes
+
+Para cada análise, registrar:
+
+- versão do R/Python;
+- sistema operacional;
+- pacotes;
+- versões dos pacotes;
+- dependências externas;
+- data de execução.
+
+## Controle de versão
+
+Utilizar Git para:
+
+- código;
+- documentação;
+- metadados;
+- workflows;
+- arquivos pequenos necessários à reprodução.
+
+Evitar colocar no Git:
+
+- dados brutos grandes;
+- dados pessoais;
+- dados restritos;
+- credenciais;
+- tokens;
+- arquivos temporários.
+
+## Checklist antes de publicar
+
+- [ ] Fonte identificada
+- [ ] Licença verificada
+- [ ] Metadados preenchidos
+- [ ] Variáveis documentadas
+- [ ] Dados sensíveis removidos/protegidos
+- [ ] Código versionado
+- [ ] Dependências registradas
+- [ ] Resultado validado
+- [ ] Limitações descritas
+- [ ] Citação definida
 
 Qualquer transformação deve ser realizada por código ou procedimento documentado, gerando uma nova versão ou camada.
