@@ -2,7 +2,7 @@
 
 O SESAM adotará como referência a **ISO 19115-1:2014 — Geographic information**, especialmente para conjuntos de dados geográficos.
 
-# Documentação da fonte
+## Documentação da fonte
 
 Para cada fonte, registrar:
 
