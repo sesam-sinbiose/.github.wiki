@@ -18,6 +18,7 @@ FONTES ORIGINAIS
       |-- datas
       |-- taxonomia
       |-- unidades
+      |-- metadados
       v
 03_outputs
       |
@@ -25,8 +26,13 @@ FONTES ORIGINAIS
       |-- figuras
       |-- tabelas
       |-- relatórios
-      |-- metadados
       |-- documentação
+04_code
+      |
+      |-- scripts_harmonização
+      |-- scripts_indicadores
+      |-- scripts_outputs
+
 ```
 
 ## Dimensão dos dados
