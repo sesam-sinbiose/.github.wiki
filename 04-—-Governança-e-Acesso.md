@@ -1,6 +1,6 @@
 ## Princípio
 
-O SESAM adota a abordagem de **ciência aberta**: tornar métodos, documentação e resultados tão acessíveis quanto possível, tão fechados quanto necessário, respeitando a legislação, segurança, direitos territoriais e restrições de uso.
+O SESAM adota a abordagem de **ciência aberta**: tornar métodos, documentação e resultados tão acessíveis quanto possível e tão fechados quanto necessário, respeitando a legislação, a segurança, os direitos territoriais e as restrições de uso.
 
 ## Níveis de acesso
 
