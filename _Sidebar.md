@@ -5,7 +5,7 @@
 - [[01 — Visão Geral]]
 
 ### Dados
-- [[02 — Gestão de Dados]]
+- [[02 — Gestão dos Dados]]
 - [[03 — Construção de metadados]]
 
 ### Governança
