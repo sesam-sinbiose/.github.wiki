@@ -1,5 +1,3 @@
-# 01 — Visão Geral
-
 ## Pergunta central
 
 **Quais fatores, presentes nos diferentes territórios e seus contextos, são mais relevantes para avaliar o risco e a proteção contra zoonoses na perspectiva de Uma Só Saúde?**
